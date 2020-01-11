@@ -6,4 +6,4 @@ This the list of the currently supported controllers:
 | E1743 | Light | E1743Controller | on, off, brightness_up, brightness_down, brightness_stop | 350 |![E1743](https://www.zigbee2mqtt.io/images/devices/E1743.jpg) |
 | ICTC-G-1 | Light | ICTCG1Controller | rotate_left, rotate_left_quick, rotate_right, rotate_right_quick, rotate_stop | 350 |![ICT-G-1](https://www.zigbee2mqtt.io/images/devices/ICTC-G-1.jpg) |
 | E1744 | Light | E1744LightController | play_pause, skip_forward, skip_backward, rotate_left, rotate_right, rotate_stop | 350 |![E1744](https://www.zigbee2mqtt.io/images/devices/E1744.jpg) |
-| E1744 | Media player | E1744MediaPlayerController | play_pause, skip_forward, skip_backward, rotate_left, rotate_right, rotate_stop | 500 |![E1744](https://www.zigbee2mqtt.io/images/devices/E1744.jpg) |
+| E1744 | Media player | E1744MediaPlayerController | play_pause (toggle light), skip_forward (full brightness with 2 clicks), rotate_left, rotate_right, rotate_stop | 500 |![E1744](https://www.zigbee2mqtt.io/images/devices/E1744.jpg) |
