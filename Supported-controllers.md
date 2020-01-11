@@ -7,3 +7,4 @@ This the list of the currently supported controllers:
 | ICTC-G-1 | Light | ICTCG1Controller | rotate_left, rotate_left_quick, rotate_right, rotate_right_quick, rotate_stop | 350 |![ICT-G-1](https://www.zigbee2mqtt.io/images/devices/ICTC-G-1.jpg) |
 | E1744 | Light | E1744LightController | play_pause, skip_forward, skip_backward, rotate_left, rotate_right, rotate_stop | 350 |![E1744](https://www.zigbee2mqtt.io/images/devices/E1744.jpg) |
 | E1744 | Media player | E1744MediaPlayerController | play_pause (toggle light), skip_forward (full brightness with 2 clicks), rotate_left, rotate_right, rotate_stop | 500 |![E1744](https://www.zigbee2mqtt.io/images/devices/E1744.jpg) |
+| Hue dimmer | Light | HueDimmerController | on-press, on-hold, on-hold-release, up-press, up-hold, up-hold-release, down-press, down-hold, down-hold-release, off-press, off-hold, off-hold-release | 350 |![324131092621](https://www.zigbee2mqtt.io/images/devices/324131092621.jpg) |
