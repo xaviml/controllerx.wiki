@@ -10,6 +10,7 @@ This controller allows the devices to control light or group of lights. This all
 | `light`           | False    | string \| dictionary | - | `group.livingroom_lights` or `light.kitchen` | The light (or group of lights) you want to control |
 | `manual_steps`    | True     | int                  | 10          | | Number of steps to go from min to max when clicking. If the value is 2 with one click you will set the light to 50% and with another one to 100%. |
 | `automatic_steps` | True     | int                  | 10          |                                                                                                                                         | Number of steps to go from min to max when smoothing. If the value is 2 with one click you will set the light to 50% and with another one to 100%. |
+| `smooth_power_on` | True     | boolean | False | | If `True` the associated light will be set to minimum brightness when brightness up is clicked or hold.
 | `delay`           | True     | int                  | [Device specific](/xaviml/z2m_ikea_controller/wiki/Supported-controllers)         |                                                                                                                                         | Delay in milliseconds that takes between sending the instructions to the light (for the smooth functionality). Note that the maximum value is 1000 and if leaving to 0, you might get uncommon behavior.                     |
 
 Light dictionary for the `light` attribute:
