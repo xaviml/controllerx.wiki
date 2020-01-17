@@ -1,6 +1,6 @@
 Each device supports a type of controller and this is what gives them the functionality over an entity. As for now, the two types of supported controllers are lights and media players.
 
-Here you can check the specific parameters that each type of controller needs. Check the [README.md](https://github.com/xaviml/z2m_ikea_controller) for the generic parameters.
+Here you can check the specific parameters that each type of controller needs. Check the [README.md](https://github.com/xaviml/controllerx) for the generic parameters.
 
 ### Light controller
 This controller allows the devices to control light or group of lights. This allows you to 
@@ -11,7 +11,7 @@ This controller allows the devices to control light or group of lights. This all
 | `manual_steps`    | True     | int                  | 10          | | Number of steps to go from min to max when clicking. If the value is 2 with one click you will set the light to 50% and with another one to 100%. |
 | `automatic_steps` | True     | int                  | 10          |                                                                                                                                         | Number of steps to go from min to max when smoothing. If the value is 2 with one click you will set the light to 50% and with another one to 100%. |
 | `smooth_power_on` | True     | boolean | False | | If `True` the associated light will be set to minimum brightness when brightness up is clicked or hold.
-| `delay`           | True     | int                  | [Device specific](/xaviml/z2m_ikea_controller/wiki/Supported-controllers)         |                                                                                                                                         | Delay in milliseconds that takes between sending the instructions to the light (for the smooth functionality). Note that the maximum value is 1000 and if leaving to 0, you might get uncommon behavior.                     |
+| `delay`           | True     | int                  | [Device specific](/xaviml/controllerx/wiki/Supported-controllers)         |                                                                                                                                         | Delay in milliseconds that takes between sending the instructions to the light (for the smooth functionality). Note that the maximum value is 1000 and if leaving to 0, you might get uncommon behavior.                     |
 
 Light dictionary for the `light` attribute:
 
